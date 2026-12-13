@@ -1,0 +1,19 @@
+{
+    "ollama_url": "http://localhost:11434",
+    "modelo": "llama3.1:8b",
+    "modelo_alternativo": "deepseek-coder:1.5b",
+    "ventana": {
+        "titulo": "mako_ai",
+        "ancho": 1100,
+        "alto": 850
+    },
+    "servidor": {
+        "host": "127.0.0.1",
+        "puerto": 5000
+    },
+    "ia": {
+        "temperature": 0.7,
+        "num_predict": 2048,
+        "idioma": "es"
+    }
+}

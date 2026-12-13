@@ -1,0 +1,14 @@
+[package]
+name = "mako_ai-launcher"
+version = "1.0.0"
+edition = "2021"
+
+# Lanzador nativo de mako_ai escrito en Rust.
+# Compila con: cargo build --release
+# El binario resultante arranca el backend Python y abre la interfaz.
+
+[dependencies]
+
+[[bin]]
+name = "mako_ai"
+path = "src/main.rs"
